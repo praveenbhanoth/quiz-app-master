@@ -1,18 +1,18 @@
 <h1 align="center">
-  <a href="https://safdarjamal.github.io/quiz-app/">
+  <a href="https://praveenbhanoth.github.io/quiz-app-master/">
     QuizApp
   </a>
 </h1>
 
 <p align="center">
-  <a href="https://github.com/SafdarJamal/quiz-app/actions?query=workflow%3A%22Node.js+CI%22">
-    <img src="https://github.com/SafdarJamal/quiz-app/workflows/Node.js%20CI/badge.svg" alt="Node.js CI" />
+  <a href="https://github.com/praveenbhanoth/quiz-app-master/actions?query=workflow%3A%22Node.js+CI%22">
+    <img src="https://github.com/praveenbhanoth/quiz-app-master/workflows/Node.js%20CI/badge.svg" alt="Node.js CI" />
   </a>
-  <a href="https://github.com/SafdarJamal/quiz-app/releases">
-    <img src="https://img.shields.io/github/v/release/SafdarJamal/quiz-app" alt="GitHub Release (latest by date)" />
+  <a href="https://github.com/praveenbhanoth/quiz-app-master/releases">
+    <img src="https://img.shields.io/github/v/release/praveenbhanoth/quiz-app-master" alt="GitHub Release (latest by date)" />
   </a>
-  <a href="https://github.com/SafdarJamal/quiz-app/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/SafdarJamal/quiz-app" alt="License" />
+  <a href="https://github.com/praveenbhanoth/quiz-app-master/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/praveenbhanoth/quiz-app-master" alt="License" />
   </a>
 </p>
 
@@ -20,7 +20,19 @@
   QuizApp is a free and open-source quiz application that lets you play fully customized quizzes right in the browser.
 </p>
 
-![QuizApp](https://github.com/SafdarJamal/quiz-app/assets/48409548/22e9696d-bab4-4aa5-a028-4a4f9ce71777)
+![QuizApp](https://github.com/praveenbhanoth/quiz-app-master/assets/48409548/22e9696d-bab4-4aa5-a028-4a4f9ce71777)
+
+## Built with
+
+- [React](http://react.dev)
+- [Semantic UI](https://semantic-ui.com)
+- [Open Trivia Database API](https://opentdb.com/api_config.php)
+
+## Development
+
+To get a local copy of the code, clone it using git:
+
+
 
 ## Built with
 
@@ -51,6 +63,9 @@ npm start
 
 And then open http://localhost:3000 to view it in the browser.
 
+
+And then open http://localhost:3000 to view it in the browser.
+
 #### Available Scripts
 
 In this project, you can run the following scripts:
@@ -64,8 +79,8 @@ In this project, you can run the following scripts:
 
 ## Credits
 
-QuizApp is built and maintained by [Safdar Jamal](https://safdarjamal.github.io).
+QuizApp is built and maintained by [Praveen Bhanoth](https://github.com/praveenbhanoth).
 
 ## License
 
-Code released under the [MIT license](https://github.com/SafdarJamal/quiz-app/blob/master/LICENSE).
+Code released under the [MIT license](https://github.com/praveenbhanoth/quiz-app-master/blob/main/LICENSE).
